@@ -1,5 +1,277 @@
 [
   {
+    "id": "arxiv:2611.36781",
+    "title": "Topologically compensated polar skyrmions in twisted oxide membranes",
+    "titleZh": "扭转氧化物膜中的拓扑补偿极性斯格明子",
+    "authors": "Kim, Young-Hoon; Walker, Harrison A.; Sha, Haozhi; Ghanbari, Reza; Ni, Haoyang; Rodrigues, Eli; Miao, Jianwei; Ramesh, Ramamoorthy; Xu, Ruijuan; Pantelides, Sokrates T.; Chi, Miaofang",
+    "journal": "arXiv",
+    "year": 2026,
+    "doi": "",
+    "url": "https://arxiv.org/abs/2611.36781v1",
+    "material": "扭转 NaNbO₃ 双膜",
+    "tags": [
+      "arXiv",
+      "公告待核",
+      "30日检索",
+      "磁性、拓扑与自旋"
+    ],
+    "category": "磁性、拓扑与自旋",
+    "date": "2026-11-30",
+    "access": "全文精读：v1 17页正文、图1–4和图注；独立SI/影片未取得。",
+    "summary": "NaNbO₃双膜相干扭合后剪切场在界面两侧反号，原子位移重建显示相反旋绕；三维模型得到相邻两层每莫尔胞Q=+2、−2，净拓扑电荷补偿为计算归属。",
+    "reportSlug": "2026-11-30",
+    "reportKind": "daily",
+    "reportUrl": "https://wang812229.github.io/crystal-growth-property-control/reports/2026-11-30/#paper-1",
+    "researchIdeas": [
+      {
+        "id": "twisted-nano3-nb-ta-asymmetric-polar",
+        "title": "扭转NaNbO₃/Na(Nb₁₋xTa_x)O₃双膜：打破极性拓扑补偿的层间对称性",
+        "material": "上膜NaNbO₃；下膜Na(Nb₁₋xTa_x)O₃，低x、Ta⁵⁺名义取Nb⁵⁺B位；保持近匹配相干接口和同厚度，比较对称双膜。",
+        "status": "needs-review",
+        "prediction": "低Ta先改变Nb-O/Ta-O极化位移及剪切-极化响应，预计两侧|P|或旋绕半径不再匹配，而只要P连续且非零、拓扑分区不改变，Q仍可保持±2。随取代/应变达到相变或极化消失才可能改变整数补偿；若两侧极化分布与镜像一致则否定低Ta影响方向。",
+        "url": "https://wang812229.github.io/crystal-growth-property-control/ideas/#2026-11-30-twisted-nano3-nb-ta-asymmetric-polar"
+      }
+    ]
+  },
+  {
+    "id": "arxiv:2611.37011",
+    "title": "Magnetic-Field-Induced Contraction in Sintered CrSb0.5Te0.5",
+    "titleZh": "烧结 CrSb₀.₅Te₀.₅ 中的磁场诱导收缩",
+    "authors": "Okamoto, Yoshihiko; Kubota, Yuki; Katayama, Naoyuki; Takahashi, Kohki; Hirai, Daigorou; Takenaka, Koshi",
+    "journal": "arXiv",
+    "year": 2026,
+    "doi": "",
+    "url": "https://arxiv.org/abs/2611.37011v1",
+    "material": "CrSb / CrSb₀.₅Te₀.₅",
+    "tags": [
+      "arXiv",
+      "公告待核",
+      "30日检索",
+      "磁性、拓扑与自旋"
+    ],
+    "category": "磁性、拓扑与自旋",
+    "date": "2026-11-30",
+    "access": "全文精读：v1 6页，制备与磁测/衍射，图1–5及正文。",
+    "summary": "SPS烧结CrSb₀.₅Te₀.₅在180 K、9 T体积相对收缩约−920 ppm，CrSb对照近零；晶粒各向异性及微结构可能放大宏观磁致收缩。",
+    "reportSlug": "2026-11-30",
+    "reportKind": "daily",
+    "reportUrl": "https://wang812229.github.io/crystal-growth-property-control/reports/2026-11-30/#paper-2",
+    "researchIdeas": []
+  },
+  {
+    "id": "arxiv:2611.37817",
+    "title": "Gate-tunable weak localization and magnetoconductance in La-doped SrSnO3 thin-film devices",
+    "titleZh": "La 掺杂 SrSnO₃ 薄膜器件中栅压可调的弱局域化和磁电导",
+    "authors": "Cheng, Long; Koo, Junghyun; Won, Dongho; Kim, Donghwan; Zhu, Chengyu; Jalan, Bharat; Lee, Kiyoung; Sun, Weideng; Qiu, Gang",
+    "journal": "arXiv",
+    "year": 2026,
+    "doi": "",
+    "url": "https://arxiv.org/abs/2611.37817v1",
+    "material": "La:SrSnO₃/Al₂O₃",
+    "tags": [
+      "arXiv",
+      "公告待核",
+      "30日检索",
+      "二维材料与量子器件"
+    ],
+    "category": "二维材料与量子器件",
+    "date": "2026-11-30",
+    "access": "全文精读：v1 18页，Methods、图1–5与文内Supplementary Note 1及补图。",
+    "summary": "15.4 nm外延氧化物在Al₂O₃覆盖后电导与有效Hall量变化；低温正磁电导与垂直场缩放支持弱局域化，ILP模型得到可调相干长度。",
+    "reportSlug": "2026-11-30",
+    "reportKind": "daily",
+    "reportUrl": "https://wang812229.github.io/crystal-growth-property-control/reports/2026-11-30/#paper-3",
+    "researchIdeas": []
+  },
+  {
+    "id": "arxiv:2611.37677",
+    "title": "Magneto-optical spectroscopy of (In)GaSb/AlGaSb quantum dots",
+    "titleZh": "（In）GaSb/AlGaSb 量子点的磁光谱",
+    "authors": "Barbieri, Giulio; Llorens, José Manuel; Chellu, Abhiroop; Hilska, Joonas; Leguay, Lucie; Schliwa, Andrei; Hakkarainen, Teemu; Alén, Benito",
+    "journal": "arXiv",
+    "year": 2026,
+    "doi": "",
+    "url": "https://arxiv.org/abs/2611.37677v1",
+    "material": "(In)GaSb/AlGaSb",
+    "tags": [
+      "arXiv",
+      "公告待核",
+      "30日检索",
+      "二维材料与量子器件"
+    ],
+    "category": "二维材料与量子器件",
+    "date": "2026-11-30",
+    "access": "全文精读：v1 10页，样品生长/磁PL及8带k·p、图1–6、结论。",
+    "summary": "量子点磁PL的多条激发态色散由8带k·p关联到不同电子轨道；In可能改变空穴局限，34×31 nm几何为光谱约束的有效模型。",
+    "reportSlug": "2026-11-30",
+    "reportKind": "daily",
+    "reportUrl": "https://wang812229.github.io/crystal-growth-property-control/reports/2026-11-30/#paper-4",
+    "researchIdeas": []
+  },
+  {
+    "id": "doi:10.1021/acsami.6c19303",
+    "title": "Thickness and Annealing Temperature Dependence of Imprint in HZO Ferroelectric Thin Films",
+    "titleZh": "HZO 铁电薄膜印记效应对厚度和退火温度的依赖",
+    "authors": "Qu You; Qiqi Zeng; Binjian Zeng; Shuaizhi Zheng; Qiong Yang; Qiangxiang Peng; Yichun Zhou; Min Liao",
+    "journal": "ACS Applied Materials & Interfaces",
+    "year": 2026,
+    "doi": "10.1021/acsami.6c19303",
+    "url": "https://doi.org/10.1021/acsami.6c19303",
+    "material": "W/Hf₀.₅Zr₀.₅O₂/W",
+    "tags": [
+      "正式期刊",
+      "仅摘要",
+      "晶体生长和物性调控"
+    ],
+    "category": "晶体生长和物性调控",
+    "date": "2026-11-30",
+    "access": "仅摘要：Crossref公开摘要，HTML/PDF返回403，SI未取得；机构会话未建立。",
+    "summary": "厚度减小、退火温度升高与印记诱发矫顽电压偏移减弱相关，作者认为界面电荷注入和声子辅助隧穿是主机制。",
+    "reportSlug": "2026-11-30",
+    "reportKind": "daily",
+    "reportUrl": "https://wang812229.github.io/crystal-growth-property-control/reports/2026-11-30/#paper-5",
+    "researchIdeas": []
+  },
+  {
+    "id": "doi:10.1021/acsami.6c18373",
+    "title": "High Thermoelectric Performance of Triple Half-Heusler Composition ZnV2Co3Sb3",
+    "titleZh": "三重半赫斯勒组成 ZnV₂Co₃Sb₃ 的高热电性能",
+    "authors": "Kazuki Imasato; Masanobu Miyata; Piyawat Piyasin; Hiroki Sakai; Takahiro Inoue; Matthias T. Agne; Atsushi Yamamoto; Michihiro Ohta",
+    "journal": "ACS Applied Materials & Interfaces",
+    "year": 2026,
+    "doi": "10.1021/acsami.6c18373",
+    "url": "https://doi.org/10.1021/acsami.6c18373",
+    "material": "Zn₁₋ₓV₂₊ₓCo₃Sb₃",
+    "tags": [
+      "正式期刊",
+      "仅摘要",
+      "晶体生长和物性调控"
+    ],
+    "category": "晶体生长和物性调控",
+    "date": "2026-11-30",
+    "access": "仅摘要：Crossref公开摘要，ACS HTML/PDF 403，SI及公开稿待取得。",
+    "summary": "实际合成x=0–0.3的三重半赫斯勒，富V组成的热电性能体现电子调节和晶格散射的折衷。",
+    "reportSlug": "2026-11-30",
+    "reportKind": "daily",
+    "reportUrl": "https://wang812229.github.io/crystal-growth-property-control/reports/2026-11-30/#paper-6",
+    "researchIdeas": []
+  },
+  {
+    "id": "arxiv:2611.36901",
+    "title": "KTaO3-based Double Quantum Dots in the single-electron limit",
+    "titleZh": "单电子极限下的 KTaO₃ 基双量子点",
+    "authors": "Biswas, Sayanwita; Yang, Jiangfeng; Mandal, Prithwijit; Klingman, Miles; Takale, Sakshi; Ramachandran, Ranjani; Hajikhani, Aria; Irvin, Patrick; Eom, Chang-Beom; Levy, Jeremy",
+    "journal": "arXiv",
+    "year": 2026,
+    "doi": "",
+    "url": "https://arxiv.org/abs/2611.36901v1",
+    "material": "CaZrO₃/KTaO₃(100)",
+    "tags": [
+      "arXiv",
+      "公告待核",
+      "30日检索",
+      "二维材料与量子器件"
+    ],
+    "category": "二维材料与量子器件",
+    "date": "2026-11-30",
+    "access": "全文精读：v1 17页，Device platform、Methods、图1–4，文末补图S1–S3与表S1。",
+    "summary": "CaZrO₃/KTaO₃外延界面中，通过导电AFM写入、侧栅和背栅实现从单点至双点及低电子占据的可调输运；单电子占据依赖电荷稳定图判定，尚非自旋读出。",
+    "reportSlug": "2026-11-30",
+    "reportKind": "daily",
+    "reportUrl": "https://wang812229.github.io/crystal-growth-property-control/reports/2026-11-30/#paper-7",
+    "researchIdeas": []
+  },
+  {
+    "id": "arxiv:2611.33717",
+    "title": "Crystal-Symmetry-Dependent Field-Free Superconducting Diode Effect in CoPt/Nb Heterostructures",
+    "titleZh": "CoPt/Nb 异质结构中依赖晶体对称性的零外场超导二极管效应",
+    "authors": "Yu, He; Chen, Jiaxin; Zhang, Yi; Zhao, Gan; Shao, Yizhen; Li, Jiaxu; He, Yu; Wang, Qiusha; Zhu, Yuanliang; Han, Bin; Qu, Junda; Lyu, Haochang; Dong, Bowen; Qi, Jie; Zhu, Dapeng; Zhu, Daoqian; Zhao, Yunchi; Liu, Liang; Wang, Shouguo; Zhao, Weisheng; Yang, Guang",
+    "journal": "arXiv",
+    "year": 2026,
+    "doi": "",
+    "url": "https://arxiv.org/abs/2611.33717v1",
+    "material": "MgO(111)/A1-CoPt/Nb",
+    "tags": [
+      "arXiv",
+      "三日回溯",
+      "高温与非常规超导"
+    ],
+    "category": "高温与非常规超导",
+    "date": "2026-11-29",
+    "access": "全文精读：v1 正文23页，Results、Methods、图1–5；独立SI未取得，正文引用S1–S2及Note 6。",
+    "summary": "定向外延A1-CoPt/Nb产生随电流晶向三重周期变化的非互易临界电流，磁化反转或转60°使极性换向，磁镜轴抑制；二次谐波支持涡旋解释，未直接成像涡旋。",
+    "reportSlug": "2026-11-29",
+    "reportKind": "daily",
+    "reportUrl": "https://wang812229.github.io/crystal-growth-property-control/reports/2026-11-29/#paper-1",
+    "researchIdeas": [
+      {
+        "id": "co-pt-pd-111-nb-magnetic-mirror",
+        "title": "A1-Co₃₀Pt₇₀₋zPd_z/Nb中保持(111)对称性的等价金属置换",
+        "material": "MgO(111)/A1-Co₃₀Pt₇₀₋zPd_z(6 nm)/Nb(30 nm)，z低量原子百分比；Pt/Pd同族，名义替代Pt的无序fcc子晶格，实际有序及分凝未知。",
+        "status": "needs-review",
+        "prediction": "若三重磁镜对称保持，零点和60°反号应保持；在相同磁化和Nb参数下预期三重谐波幅值降低。若幅值不降或增强且边缘、磁矩相近，则更支持涡旋边缘势与散射而非简单SOC控制。",
+        "url": "https://wang812229.github.io/crystal-growth-property-control/ideas/#2026-11-29-co-pt-pd-111-nb-magnetic-mirror"
+      }
+    ]
+  },
+  {
+    "id": "arxiv:2611.33869",
+    "title": "Structural Anisotropy in Bi2Se3/λ-(BETS)2GaCl4 Topological Insulator/Superconductor Bilayer",
+    "titleZh": "Bi₂Se₃/λ-(BETS)₂GaCl₄ 拓扑绝缘体/超导体双层中的结构各向异性",
+    "authors": "Santana, Fathan M.; Agustin, Arifa D.; Firdaus, Aulia A.; Baqiya, Malik A.; Darminto, Darminto; Nuryadin, Muhammad K.; Sasaki, Takahiko; Watanabe, Isao; Kobayashi, Takuya; Taniguchi, Hiromi; Ishii, Yasuyuki; Marra, Pasquale; Mele, Paolo; Sari, Dita P.",
+    "journal": "arXiv",
+    "year": 2026,
+    "doi": "",
+    "url": "https://arxiv.org/abs/2611.33869v1",
+    "material": "Bi₂Se₃/λ-(BETS)₂GaCl₄",
+    "tags": [
+      "arXiv",
+      "三日回溯",
+      "磁性、拓扑与自旋"
+    ],
+    "category": "磁性、拓扑与自旋",
+    "date": "2026-11-29",
+    "access": "全文精读：v1 6页，实验段、图1–5及晶胞参数表。",
+    "summary": "Bi₂Se₃沉积于有机λ-Ga单晶，FIB与SC-XRD直接证实界面和取向依赖结构；ab面4 min变化最大，ac面变化弱；能带为基于精修结构的DFT，未证实拓扑超导。",
+    "reportSlug": "2026-11-29",
+    "reportKind": "daily",
+    "reportUrl": "https://wang812229.github.io/crystal-growth-property-control/reports/2026-11-29/#paper-2",
+    "researchIdeas": []
+  },
+  {
+    "id": "doi:10.1038/s42005-026-02942-8",
+    "title": "Unveiling persistent charge density wave order near the pseudogap boundary in superconducting calcium doped YBa2Cu3Oy",
+    "titleZh": "揭示钙掺杂 YBa₂Cu₃Oᵧ 超导体中赝能隙边界附近持续存在的电荷密度波序",
+    "authors": "Hai Huang; Zhipeng Zhong; Yezhao Zhuang; Jianlin Shi; Wei He; Ronny Sutarto; Simin Huang; Yanhan Zhu; Xin Yao; Cheng-Tai Kuo; Haichao Xu; Rui Peng; Jianlu Wang; Junhao Chu; Jun-Sik Lee",
+    "journal": "Communications Physics",
+    "year": 2026,
+    "doi": "10.1038/s42005-026-02942-8",
+    "url": "https://doi.org/10.1038/s42005-026-02942-8",
+    "material": "Y₀.₈₈Ca₀.₁₂Ba₂Cu₃Oᵧ",
+    "tags": [
+      "正式期刊",
+      "Online First",
+      "高温与非常规超导"
+    ],
+    "category": "高温与非常规超导",
+    "date": "2026-11-28",
+    "access": "全文精读：出版社7页在刊稿，Results、Discussion、Methods、图1–4；10页SI（注1、表S1、图S1–S6及背景说明）。",
+    "summary": "利用 Ca 代 Y 与氧退火独立扩展过掺杂区，RSXS 直接看到 p≈0.198、0.20 的短程CDW，p≈0.205、0.214 未见可判的温变峰；接近赝能隙边界但 p 的系统不确定性和探测下限需保留。",
+    "reportSlug": "2026-11-28",
+    "reportKind": "daily",
+    "reportUrl": "https://wang812229.github.io/crystal-growth-property-control/reports/2026-11-28/#paper-1",
+    "researchIdeas": [
+      {
+        "id": "ca-ybco-lu-spacing-fixed-p",
+        "title": "固定空穴浓度的 Ca-YBCO：少量 Lu 置换 Y，测试层间距对近赝能隙 CDW 的作用",
+        "material": "(Y₀.₈₈₋zLu_zCa₀.₁₂)Ba₂Cu₃Oᵧ，低z；名义Lu³⁺占Y³⁺位，Ca²⁺保持0.12，调氧实现p匹配。实际位点与互溶未知。",
+        "status": "needs-review",
+        "prediction": "如果Lu³⁺进入Y位且使双层附近晶格收缩，预期CDW相关峰在相同p、同T/Tc下进一步变宽、相关长度缩短（局域化学压和混合位点应变可能降低平面相干）。若变窄则支持压缩增强关联的反向机制；如只有p显著变化则不能判定化学压力。",
+        "url": "https://wang812229.github.io/crystal-growth-property-control/ideas/#2026-11-28-ca-ybco-lu-spacing-fixed-p"
+      }
+    ]
+  },
+  {
     "id": "doi:10.1021/acs.nanolett.6c04853",
     "title": "Au-Free Hexagonal SiGe Nanowires and Quantum Dots",
     "titleZh": "无金催化的六方 SiGe 纳米线与量子点",
