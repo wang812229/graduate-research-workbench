@@ -1,5 +1,70 @@
 [
   {
+    "id": "doi:10.1021/acs.nanolett.6c04609",
+    "title": "Probing Proximity-Induced Superconductivity in Bilayer Graphene Using Gate-Defined Quantum Dots",
+    "titleZh": "利用栅极定义的量子点探测双层石墨烯中的近邻诱导超导",
+    "authors": "Philipp Schmidt；Mathies Funke；Till Tenger；Katarina Stanojević；Hubert Dulisch；Kenji Watanabe；Takashi Taniguchi；Fabian Hassler；Christian Volk；Szabolcs Csonka；Christoph Stampfer",
+    "journal": "Nano Letters",
+    "year": 2026,
+    "doi": "10.1021/acs.nanolett.6c04609",
+    "url": "https://doi.org/10.1021/acs.nanolett.6c04609",
+    "material": "NbSe₂／双层石墨烯／hBN",
+    "tags": [
+      "正式期刊",
+      "双层石墨烯",
+      "NbSe₂",
+      "近邻超导",
+      "干转移",
+      "量子点",
+      "二维材料与量子器件"
+    ],
+    "category": "二维材料与量子器件",
+    "date": "2026-12-08",
+    "access": "全文精读｜合法公开 arXiv v2 正文图1–4与随稿 SI，重点读器件、磁场对照和长度标度。ACS 版及独立 SI 入口未取得，正文数据引用 v2。",
+    "summary": "位置可调量子点测得最高约 80 μeV 的诱导能隙，局域态密度压低延至微米尺度。少量空间点与现有拟合尚不足以单独判别弹道和扩散。",
+    "reportSlug": "2026-12-08",
+    "reportKind": "daily",
+    "reportUrl": "https://wang812229.github.io/crystal-growth-property-control/reports/2026-12-08/#paper-1",
+    "researchIdeas": []
+  },
+  {
+    "id": "doi:10.1038/s41467-026-79787-w",
+    "title": "Humidity-driven nonlinear modulation of graphene reflectivity via interfacial wetting behavior",
+    "titleZh": "界面润湿行为介导的湿度驱动石墨烯反射率非线性调制",
+    "authors": "Yang Liu；Cheng Li；Zhen Wan；Tiantian Ma；Wei Zhou；Shangchun Fan",
+    "journal": "Nature Communications",
+    "year": 2026,
+    "doi": "10.1038/s41467-026-79787-w",
+    "url": "https://doi.org/10.1038/s41467-026-79787-w",
+    "material": "5 层、10 层悬空石墨烯",
+    "tags": [
+      "正式期刊",
+      "悬空膜",
+      "湿转移",
+      "石墨烯",
+      "润湿",
+      "物性调控",
+      "晶体生长和物性调控"
+    ],
+    "category": "晶体生长和物性调控",
+    "date": "2026-12-08",
+    "access": "全文精读｜出版社 Article in Press，Methods、图1–5、正文引述的 SI 光学测量与网格检验；公开 SI PDF 已取得，只有可解析部分用于核对。",
+    "summary": "5/10 层悬空石墨烯反射率随湿度先增后降。报告的调制幅度为 100%/49.8%，液滴径与覆盖率的作用由图像与光学模拟联合支持。",
+    "reportSlug": "2026-12-08",
+    "reportKind": "daily",
+    "reportUrl": "https://wang812229.github.io/crystal-growth-property-control/reports/2026-12-08/#paper-2",
+    "researchIdeas": [
+      {
+        "id": "suspended-graphene-bn-face-controls",
+        "title": "用正反面单层 hBN 区分悬空石墨烯的润湿和力学效应",
+        "material": "悬空 hBN(1L)/石墨烯(5L) 与同总层数的反向石墨烯(5L)/hBN(1L) 对照。RH 从上表面单侧引入。层数与覆盖连续性待核。",
+        "status": "needs-review",
+        "prediction": "若主导变量是上表面凝结，换成 hBN 暴露面后液滴覆盖–RH 曲线会系统改变，反射转折随表面成像指标移动。把反射按实际径和覆盖率重排后两组差值应缩小。若两种层序的曲率相近而光学差异与液滴无关，应先检验光学边界或湿度驱动张力。",
+        "url": "https://wang812229.github.io/crystal-growth-property-control/ideas/#2026-12-08-suspended-graphene-bn-face-controls"
+      }
+    ]
+  },
+  {
     "id": "doi:10.1038/s41467-026-79759-0",
     "title": "Nonresonant nonlinear magnonics in an antiferromagnet",
     "titleZh": "反铁磁体中的非共振非线性磁振子动力学",
