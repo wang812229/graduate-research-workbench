@@ -1,5 +1,42 @@
 [
   {
+    "id": "doi:10.1038/s41535-026-00948-7",
+    "title": "Ultrafast electronic dynamics and laser-induced incoherence in 1T″-TaTe2",
+    "titleZh": "1T″-TaTe₂ 中的超快电子动力学与激光诱导的失相干",
+    "authors": "Cheng-Hsun Larry Wu；Yi Lin；Maximilian Huber；Seng Huat Lee；Zhiqiang Mao；Alessandra Lanzara",
+    "journal": "npj Quantum Materials",
+    "year": 2026,
+    "doi": "10.1038/s41535-026-00948-7",
+    "url": "https://doi.org/10.1038/s41535-026-00948-7",
+    "material": "1T″-TaTe₂",
+    "tags": [
+      "正式期刊",
+      "TaTe₂",
+      "电荷序",
+      "tr-ARPES",
+      "超快",
+      "晶格耦合",
+      "晶体生长和物性调控"
+    ],
+    "category": "晶体生长和物性调控",
+    "date": "2026-12-09",
+    "access": "全文精读｜公开接收稿 Results、Methods、图1–4；公开 SI Notes 1–5 与图 S1–S3。",
+    "summary": "近红外激发后，低温超结构相关谱隙先快速填充，峰间距缩小至多约一成且较迟。谱线展宽与电子温度模型相符；晶格是否保持、空间相关长度怎样变化，仍需同条件衍射。",
+    "reportSlug": "2026-12-09",
+    "reportKind": "daily",
+    "reportUrl": "https://wang812229.github.io/crystal-growth-property-control/reports/2026-12-09/#paper-1",
+    "researchIdeas": [
+      {
+        "id": "tate2-nb-trimer-hot-electron-decoupling",
+        "title": "低量 Nb 替位能否缩小 TaTe₂ 电子失相干与晶格响应的时间差",
+        "material": "Ta₁₋ₓNbₓTe₂，Nb 进入 Ta 金属位，先选仍显 3×3 低温相的两个低 x。用 Te²⁻ 的形式计数对应金属位 4+、名义 d¹；真实价态、电荷转移与链内占位待测。",
+        "status": "needs-review",
+        "prediction": "假说是低量 Nb 削弱或打散一部分 Ta–Ta 局部键合。在同一吸收通量、实测电子温升和近似相同的平衡超结构归一口径下，随实测 x 上升，超结构峰面积与峰间距的下降更接近谷填充时刻，并呈更大的相对变化。若只有基线展宽增大，面积与峰间距的相对动力学保持，倾向无序散射解释。",
+        "url": "https://wang812229.github.io/crystal-growth-property-control/ideas/#2026-12-09-tate2-nb-trimer-hot-electron-decoupling"
+      }
+    ]
+  },
+  {
     "id": "doi:10.1021/acs.nanolett.6c04609",
     "title": "Probing Proximity-Induced Superconductivity in Bilayer Graphene Using Gate-Defined Quantum Dots",
     "titleZh": "利用栅极定义的量子点探测双层石墨烯中的近邻诱导超导",
