@@ -1,5 +1,91 @@
 [
   {
+    "id": "arxiv:2612.16119",
+    "title": "Signatures of vortex dynamics in Bi₂Sr₂CaCu₂O₈₊ₓ revealed by multimodal quantum sensing",
+    "titleZh": "多模态量子传感揭示 Bi₂Sr₂CaCu₂O₈₊ₓ 中的涡旋动力学特征",
+    "authors": "Kai-Hung Cheng; Zeeshawn Kazi; Rhine Samajdar; Yifan F. Zhang; Hideyuki Watanabe; Genda Gu; David A. Huse; Sarang Gopalakrishnan; Philip Kim; Nathalie P. de Leon",
+    "journal": "arXiv",
+    "year": 2026,
+    "doi": "",
+    "url": "https://arxiv.org/abs/2612.16119v1",
+    "material": "Bi₂Sr₂CaCu₂O₈₊ₓ / 金刚石 NV",
+    "tags": [
+      "arXiv",
+      "高温超导",
+      "磁通涡旋",
+      "NV 磁噪声",
+      "高温与非常规超导"
+    ],
+    "category": "高温与非常规超导",
+    "date": "2026-12-11",
+    "access": "全文精读｜官方公开 HTML 正文 I–VI、图1–5，Methods I–XIII 和 Extended Data 1–15。PDF 本地传输不完整，以官方 HTML 核对。",
+    "summary": "温升时看到磁通进入、涡旋重排与蠕动。磁噪声的场、温度和频率依赖支持多个通道，临近转变的峰可用超流弛豫解释，近零场附加通道仍不能唯一归因。",
+    "reportSlug": "2026-12-11",
+    "reportKind": "daily",
+    "reportUrl": "https://wang812229.github.io/crystal-growth-property-control/reports/2026-12-11/#paper-1",
+    "researchIdeas": [
+      {
+        "id": "bi2212-square-random-matched-vortex-noise",
+        "title": "同密度有序与打散钉扎点阵能否在 Bi-2212 中分离涡旋噪声",
+        "material": "Bi₂Sr₂CaCu₂O₈₊ₓ 单相薄片。同一母片构建等点密度、等每点剂量的方阵与位置打散阵列。保留 CuO₂ 层配位为设计目标；点内氧缺位、离子占位和价态未知。",
+        "status": "needs-review",
+        "prediction": "方阵局部涡旋占据与位置打散区域相比，会在第一匹配附近增强有序占据，并在相同传感带宽内减小与点阵位置相关的热跳跃贡献。匹配场由每元胞一个磁通量子 Bφ=Φ₀/a² 选量级；退到相同无量纲场偏离后差异应减弱。近 Tc 的远离涡旋的 GHz 峰在两区应比局部 MHz 变化更小。若越过匹配场也保持相同差异，或两频段连同局域 Tc 一起漂移，更支持损伤引起的背景/载流子变化。",
+        "url": "https://wang812229.github.io/crystal-growth-property-control/ideas/#2026-12-11-bi2212-square-random-matched-vortex-noise"
+      }
+    ]
+  },
+  {
+    "id": "arxiv:2612.16008",
+    "title": "Large electrostrain ~ 1% in thin polycrystalline BaTiO₃ piezoceramic without defect dipoles",
+    "titleZh": "无缺陷偶极子的薄片多晶 BaTiO₃ 压电陶瓷中约 1% 的大电致应变",
+    "authors": "Getaw Abebe Tina; Gobinda Das Adhikary; Rajeev Ranjan",
+    "journal": "arXiv",
+    "year": 2026,
+    "doi": "",
+    "url": "https://arxiv.org/abs/2612.16008v1",
+    "material": "BaTiO₃ 薄片多晶陶瓷",
+    "tags": [
+      "arXiv",
+      "铁电畴",
+      "原位 XRD",
+      "氧空位",
+      "晶体生长和物性调控"
+    ],
+    "category": "晶体生长和物性调控",
+    "date": "2026-12-11",
+    "access": "全文精读｜公开 v1 PDF 正文图1–4、同卷 Supplemental Material Experimental Procedure、图 S1–S8。",
+    "summary": "1280 °C 批次减薄到约 0.15 mm 后，在 30 kV/cm 量到约 1.1% 且双极近对称的应变。较高温烧结薄片的单侧大位移受弯曲影响。",
+    "reportSlug": "2026-12-11",
+    "reportKind": "daily",
+    "reportUrl": "https://wang812229.github.io/crystal-growth-property-control/reports/2026-12-11/#paper-2",
+    "researchIdeas": []
+  },
+  {
+    "id": "doi:10.1021/acsami.6c14711",
+    "title": "Investigation of the Thermal Effect on CsPbBr3 Perovskite X-ray Detectors Grown at the Atmospheric Environment Using the Spray-Coating Method",
+    "titleZh": "大气环境喷涂生长的 CsPbBr₃ 钙钛矿 X 射线探测器的热效应研究",
+    "authors": "Ting-Chun Chang; Hung-Hsueh Chen; Yu-Shan Feng; Ching-Ting Lee; Peter Chen; Hsin-Ying Lee",
+    "journal": "ACS Applied Materials & Interfaces",
+    "year": 2026,
+    "doi": "10.1021/acsami.6c14711",
+    "url": "https://doi.org/10.1021/acsami.6c14711",
+    "material": "CsPbBr₃ 喷涂厚膜",
+    "tags": [
+      "正式期刊",
+      "常压喷涂",
+      "卤化物钙钛矿",
+      "晶体生长和物性调控"
+    ],
+    "category": "晶体生长和物性调控",
+    "date": "2026-12-11",
+    "access": "仅摘要｜Crossref 公开的期刊摘要；出版社正文、直链 PDF 与 SI 均返回 403，公开仓储与题名检索未取得可读正文。",
+    "summary": "摘要中 120 °C 喷涂与 120 °C、30 min 退火组合表现最佳，样品的微观生长与测量细节待正文核验。",
+    "reportSlug": "2026-12-11",
+    "reportKind": "daily",
+    "reportUrl": "https://wang812229.github.io/crystal-growth-property-control/reports/2026-12-11/#paper-3",
+    "researchIdeas": []
+  },
+  {
     "id": "arxiv:2612.13911",
     "title": "Vapor Growth of Lead-Free Inorganic Perovskite Nanowires for near-infrared Optical Lasing",
     "titleZh": "用于近红外激射的无铅无机钙钛矿纳米线的气相生长",
