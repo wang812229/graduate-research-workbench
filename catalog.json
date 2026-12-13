@@ -1,5 +1,158 @@
 [
   {
+    "id": "doi:10.1038/s43246-026-01437-x",
+    "title": "Curiosity-driven human-in-the-loop discovery of functional solid solutions",
+    "titleZh": "好奇心驱动的人工参与式功能固溶体发现",
+    "authors": "Achintha Ihalage; Hangfeng Zhang; Mojan Omidvar; Cordelia Cavill; Charles J. M. Footer; Sajad Haq; Keith T. Butler; Yang Hao",
+    "journal": "Communications Materials",
+    "year": 2026,
+    "doi": "10.1038/s43246-026-01437-x",
+    "url": "https://doi.org/10.1038/s43246-026-01437-x",
+    "material": "Nd₀.₃Gd₀.₇CrO₃ 等四种钙钛矿固溶体",
+    "tags": [
+      "正式期刊",
+      "Nd₀.₃Gd₀.₇CrO₃ 等四种钙钛矿固溶体",
+      "晶体生长和物性调控"
+    ],
+    "category": "晶体生长和物性调控",
+    "date": "2026-12-13",
+    "access": "全文精读 · 公开 Article in Press。读筛选流程、图1–4、Methods，及 SI 图 S1、表 S1–S3。",
+    "summary": "有 4 个组成经过粉末衍射筛选呈正交钙钛矿。Nd₀.₃Gd₀.₇CrO₃ 的结构参数为下一轮磁稀释对照提供了母相基线。",
+    "reportSlug": "2026-12-13",
+    "reportKind": "daily",
+    "reportUrl": "https://wang812229.github.io/crystal-growth-property-control/reports/2026-12-13/#paper-1",
+    "researchIdeas": [
+      {
+        "id": "ndgd-chromite-ga-dilution",
+        "title": "在混合稀土正铬酸盐中独立检验 Cr 磁网络稀释",
+        "material": "(Nd₀.₃Gd₀.₇)(Cr₁₋ₓGaₓ)O₃，名义 x=0、0.025、0.05、0.10 为筛选点。拟议 Ga³⁺替代六配位 Cr³⁺，实占位、氧含量与固溶上限未知。",
+        "status": "needs-review",
+        "prediction": "Ga³⁺近等尺寸且无局域 3d 磁矩，若均匀取代且平均键角改变小，Cr–O–Cr 连通数下降，应出现母体 Cr 有序温度随实际 Ga 量下降或异常展宽。若同相同氧样品的 Cr 转变升高或稳定，单靠稀释不足，须考虑键角、各向异性、团簇或稀土耦合。低温重取向是否变化列为次级观测，先建立母体基线。",
+        "url": "https://wang812229.github.io/crystal-growth-property-control/ideas/#2026-12-13-ndgd-chromite-ga-dilution"
+      }
+    ]
+  },
+  {
+    "id": "doi:10.1103/1cbm-wc5p",
+    "title": "X-Ray View of Ultrafast Néel Vector Dynamics: Direct Observation of Light-Induced Spin Reorientation in TmFeO₃",
+    "titleZh": "超快奈尔矢量动力学的 X 射线观测：直接观测 TmFeO₃ 中的光致自旋重取向",
+    "authors": "Somnath Jana; Ronny Knut; Dmytro Afanasiev; Niko Pontius; Christian Schüßler-Langeheine; Christian Tzschaschel; Daniel Schick; Alexey V. Kimel; Olof Karis; Clemens von Korff Schmising; Stefan Eisebitt",
+    "journal": "Physical Review Letters",
+    "year": 2026,
+    "doi": "10.1103/1cbm-wc5p",
+    "url": "https://doi.org/10.1103/1cbm-wc5p",
+    "material": "浮区法 TmFeO₃ 单晶",
+    "tags": [
+      "正式期刊",
+      "浮区法 TmFeO₃ 单晶",
+      "磁性、拓扑与自旋"
+    ],
+    "category": "磁性、拓扑与自旋",
+    "date": "2026-12-13",
+    "access": "全文精读 · APS 开放 CC BY 4.0 正文。读实验方法、结果与讨论、图1–4、弛豫拟合。未取到独立 SI。",
+    "summary": "两组晶轴几何约束了近表层奈尔矢量的主要转动平面，约 20 ps 到达泵浦后平台。声子介导的各向异性变化是对时间轨迹的物理解读。",
+    "reportSlug": "2026-12-13",
+    "reportKind": "daily",
+    "reportUrl": "https://wang812229.github.io/crystal-growth-property-control/reports/2026-12-13/#paper-2",
+    "researchIdeas": []
+  },
+  {
+    "id": "doi:10.1021/acs.cgd.6c01344",
+    "title": "Tailoring the Crystallinity of Epitaxial Bi2Sr2CaCu2O8+δ Thin Films via Substrate-Induced Lattice Mismatch",
+    "titleZh": "通过衬底诱导的晶格失配调控外延 Bi₂Sr₂CaCu₂O₈₊δ 薄膜的结晶质量",
+    "authors": "Nan Wang; Yangshuo Hu; Guanghao Liu; Ruobing Feng; Tong Zhang; Wenbin Liu; Yang Qi; Bowen Zhang",
+    "journal": "Crystal Growth & Design",
+    "year": 2026,
+    "doi": "10.1021/acs.cgd.6c01344",
+    "url": "https://doi.org/10.1021/acs.cgd.6c01344",
+    "material": "Bi-2212 外延薄膜",
+    "tags": [
+      "正式期刊",
+      "Bi-2212 外延薄膜",
+      "高温与非常规超导"
+    ],
+    "category": "高温与非常规超导",
+    "date": "2026-12-13",
+    "access": "仅摘要 · 已读 Crossref 保存的出版社摘要。ACS 正文实测 403，SI DOI 入口 404，未取得可核公开作者稿。",
+    "summary": "Bi-2212 膜高度松弛，名义失配与残余应变差别大。LSAT 衬底在该批次给出最窄的转变宽度 8.2 K。",
+    "reportSlug": "2026-12-13",
+    "reportKind": "daily",
+    "reportUrl": "https://wang812229.github.io/crystal-growth-property-control/reports/2026-12-13/#paper-3",
+    "researchIdeas": []
+  },
+  {
+    "id": "doi:10.1021/acs.nanolett.6c04077",
+    "title": "Magnetic Field-Resilient Superconducting Platinum Iridium Germanosilicide for Proximitizing a Buried Germanium Quantum Well",
+    "titleZh": "用于在埋置锗量子阱中诱导邻近超导的耐磁场超导铂铱锗硅化物",
+    "authors": "Praveen Viswanathan; Erik Lemmens Sjöstrand; Davide Costa; Marinus Fischer; Athique Ahmed; Sara Martí-Sánchez; Lucas E. A. Stehouwer; Jordi Arbiol; Anasua Chatterjee; Giordano Scappucci; Karina L. Hudson",
+    "journal": "Nano Letters",
+    "year": 2026,
+    "doi": "10.1021/acs.nanolett.6c04077",
+    "url": "https://doi.org/10.1021/acs.nanolett.6c04077",
+    "material": "PtIrSiGe/Ge/SiGe",
+    "tags": [
+      "正式期刊",
+      "PtIrSiGe/Ge/SiGe",
+      "二维材料与量子器件"
+    ],
+    "category": "二维材料与量子器件",
+    "date": "2026-12-13",
+    "access": "早期公开稿精读 · arXiv:2608.09611v1 的 Methods、图1–3、界面 HAADF/EDX 和预印本附录。正式版读到出版商摘要。",
+    "summary": "两批合金薄膜在不同低温下承受 1.7 和 1.9 T 的垂向场。量子阱仍有高迁移率，但接触截面显示扩散不均匀。",
+    "reportSlug": "2026-12-13",
+    "reportKind": "daily",
+    "reportUrl": "https://wang812229.github.io/crystal-growth-property-control/reports/2026-12-13/#paper-4",
+    "researchIdeas": []
+  },
+  {
+    "id": "doi:10.1103/pyny-1f6d",
+    "title": "Hidden in-plane helical spin texture in 1T-ZrSe₂",
+    "titleZh": "1T-ZrSe₂ 中隐藏的面内螺旋自旋织构",
+    "authors": "Xinyue Wang; Xingze Dai; Zhihao Li; Jiahua Lu; Liwei Deng; Yongkang Xu; Yao Li; Liang He; Rong Zhang; Jing Wu; Shan Qiao; Yongbing Xu; Xianyang Lu",
+    "journal": "Physical Review B",
+    "year": 2026,
+    "doi": "10.1103/pyny-1f6d",
+    "url": "https://doi.org/10.1103/pyny-1f6d",
+    "material": "块体 1T-ZrSe₂",
+    "tags": [
+      "期刊已接受",
+      "块体 1T-ZrSe₂",
+      "磁性、拓扑与自旋"
+    ],
+    "category": "磁性、拓扑与自旋",
+    "date": "2026-12-13",
+    "access": "仅摘要 · APS 录用页面公开。录用版 PDF 404，未取得可核公开作者稿。",
+    "summary": "价带面内自旋信号以切向分量为主，跨 Γ 反号。上下 Se 亚层的反手性分配来自计算支持的解释。",
+    "reportSlug": "2026-12-13",
+    "reportKind": "daily",
+    "reportUrl": "https://wang812229.github.io/crystal-growth-property-control/reports/2026-12-13/#paper-5",
+    "researchIdeas": []
+  },
+  {
+    "id": "doi:10.1021/acsnano.6c11412",
+    "title": "Linearly Polarized Near-Infrared Lanthanide Photoluminescence from Monolayer-Thickness-Controlled Double Perovskite Nanoplatelets",
+    "titleZh": "单层厚度可控的双钙钛矿纳米片产生镧系离子线偏振近红外光致发光",
+    "authors": "Qi Liang; Baowei Zhang; Xiaoyu Guo; Minghua Liu; Liberato Manna; Siyu Lu",
+    "journal": "ACS Nano",
+    "year": 2026,
+    "doi": "10.1021/acsnano.6c11412",
+    "url": "https://doi.org/10.1021/acsnano.6c11412",
+    "material": "镧系离子掺杂的无铅双钙钛矿纳米片",
+    "tags": [
+      "正式期刊",
+      "镧系离子掺杂的无铅双钙钛矿纳米片",
+      "晶体生长和物性调控"
+    ],
+    "category": "晶体生长和物性调控",
+    "date": "2026-12-13",
+    "access": "仅摘要 · Crossref 保存的出版社摘要可读。ACS 正文 403，SI 入口未取得。",
+    "summary": "有序纳米片超晶格的镧系发光线偏振度最高达 0.76。偏振可量化比较，单片本征贡献尚待逐图核。",
+    "reportSlug": "2026-12-13",
+    "reportKind": "daily",
+    "reportUrl": "https://wang812229.github.io/crystal-growth-property-control/reports/2026-12-13/#paper-6",
+    "researchIdeas": []
+  },
+  {
     "id": "arxiv:2612.16308",
     "title": "Epitaxial Synthesis of a Complex Cubic Phase of FeMn",
     "titleZh": "FeMn 复杂立方相的外延合成",
