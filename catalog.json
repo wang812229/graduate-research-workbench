@@ -1,5 +1,62 @@
 [
   {
+    "id": "doi:10.1021/acs.nanolett.6c04406",
+    "title": "Flat-Band Excitons in a Three-Dimensional Supertwisted Spiral Transition-Metal Dichalcogenide",
+    "titleZh": "三维超扭转螺旋过渡金属二硫族化物中的平带激子",
+    "authors": "Yinan Dong; Yuzhou Zhao; Lennart Klebl; Taketo Handa; Yiliu Li; Ding Xu; Chiara Trovatello; Victoria Quirós-Cordero; Chennan He; Dihao Sun; Matthew Fu; Thomas P. Darlington; Kevin W. C. Kwock; Jakhangirkhodja A. Tulyagankhodjaev; Yusong Bai; Yinming Shao; Cheng Chen; Raquel Queiroz; Milan Delor; P. James Schuck; Xiaoyang Zhu; Tim O. Wehling; Song Jin; Eugene J. Mele; Dmitri N. Basov",
+    "journal": "Nano Letters",
+    "year": 2026,
+    "doi": "10.1021/acs.nanolett.6c04406",
+    "url": "https://doi.org/10.1021/acs.nanolett.6c04406",
+    "material": "WS₂",
+    "tags": [
+      "正式期刊",
+      "WS₂",
+      "二维材料与量子器件"
+    ],
+    "category": "二维材料与量子器件",
+    "date": "2026-12-15",
+    "access": "早期公开稿 · 全文精读 · 公开作者稿 arXiv:2506.21978v1 正文图1–4、Methods、同文件补充图S2–S7及实空间模型",
+    "summary": "约 6° 超扭转螺旋在厚区新增约 740 nm 与 820 nm 发光，对照与温变支持超扭转关联。直接、间接激子与平带归属由光谱和模型共同支持。",
+    "reportSlug": "2026-12-15",
+    "reportKind": "daily",
+    "reportUrl": "https://wang812229.github.io/crystal-growth-property-control/reports/2026-12-15/#paper-1",
+    "researchIdeas": [
+      {
+        "id": "ws2-two-step-twist-repeat",
+        "title": "交替两种同向扭角的 WS₂ 多层能否改变厚区激子谱线",
+        "material": "WS₂ 同质层序。相邻层同向旋转，令角增量交替为 6°−δ 与 6°+δ，使每跨两界面累计转角为 12°。δ=0 为控制，δ=2° 是第一组名义筛选角。",
+        "status": "needs-review",
+        "prediction": "同向 4°/8° 周期相对于同向 6°/6° 单步堆叠，局部界面配准与剪切环境分成两类。若 E 依赖贯穿多层的同配准耦合，先检验归一到 A 的 E 光谱权重是否降低，再看差分反射的能量或线宽是否随 δ 系统变化。若仅有两组局域独立发光，交替结构光谱应由匹配厚度的 4° 和 8° 参考样混合近似解释。",
+        "url": "https://wang812229.github.io/crystal-growth-property-control/ideas/#2026-12-15-ws2-two-step-twist-repeat"
+      }
+    ]
+  },
+  {
+    "id": "doi:10.1021/acs.nanolett.6c05102",
+    "title": "Ultrahigh-Density One-Dimensional Conductive Channels in Tungsten Oxide Films",
+    "titleZh": "氧化钨薄膜中的超高密度一维导电通道",
+    "authors": "Hao Wang; Ziyi Sun; Daheng Liu; Xiaodong Hao; Yixiao Jiang; Neng He; Xuexi Yan; Tingting Yao; Jingping Cui; Zhiqing Yang; Hengqiang Ye; Chunlin Chen",
+    "journal": "Nano Letters",
+    "year": 2026,
+    "doi": "10.1021/acs.nanolett.6c05102",
+    "url": "https://doi.org/10.1021/acs.nanolett.6c05102",
+    "material": "WO₃",
+    "tags": [
+      "正式期刊",
+      "WO₃",
+      "晶体生长与物性调控"
+    ],
+    "category": "晶体生长与物性调控",
+    "date": "2026-12-15",
+    "access": "仅摘要 · Crossref 收录的出版社摘要和逐作者单位。ACS 正文、PDF、补件被拦截，未取得公开作者稿。",
+    "summary": "摘要报告 900 °C 样品出现约 0.58 nm⁻² 的六边形原子隧道，横向电阻率比轴向高约一量级，25–300 K 的电阻率温度系数异号。",
+    "reportSlug": "2026-12-15",
+    "reportKind": "daily",
+    "reportUrl": "https://wang812229.github.io/crystal-growth-property-control/reports/2026-12-15/#paper-2",
+    "researchIdeas": []
+  },
+  {
     "id": "arxiv:2612.18180",
     "title": "A ruby-lattice chromium telluride: Cr²⁺ square pyramids and modulated magnetic order in Cs₂Cr₆Te₇ and A₄Cr₇Te₁₀ (A = Rb, Cs)",
     "titleZh": "红宝石晶格铬碲化物：Cs₂Cr₆Te₇ 和 A₄Cr₇Te₁₀（A = Rb、Cs）中的 Cr²⁺ 四方锥配位与调制磁序",
