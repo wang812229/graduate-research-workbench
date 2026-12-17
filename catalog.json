@@ -1,5 +1,62 @@
 [
   {
+    "id": "doi:10.1038/s41467-026-80134-2",
+    "title": "Electric field control of anisotropic spin traffic between spin-filtering and magnon-scattering in a layered antiferromagnet",
+    "titleZh": "电场调控层状反铁磁体中自旋过滤与磁振子散射之间的各向异性自旋输运",
+    "authors": "Mohamed Soliman; Jaime Garrido Aldea; Davy Borowski; Dorye L. Esteras; Neeraj. K. Rajak; Niels Chapuis; Abdelkarim Ouerghi; Arnaud Gloppe; Jérôme Robert; Bernard Doudin; Takashi Taniguchi; Kenji Watanabe; José H. García; Stephan Roche; Jean-François Dayen",
+    "journal": "Nature Communications",
+    "year": 2026,
+    "doi": "10.1038/s41467-026-80134-2",
+    "url": "https://doi.org/10.1038/s41467-026-80134-2",
+    "material": "CrSBr",
+    "tags": [
+      "正式期刊",
+      "CrSBr",
+      "磁性、拓扑与自旋"
+    ],
+    "category": "磁性、拓扑与自旋",
+    "date": "2026-12-17",
+    "access": "全文精读 · 公开 Nature Communications Article in Press 正文、Results 图1–6、Methods；SI 器件 AFM、SQUID/Raman、双栅电容、磁振子计算及等效电路章节。评审文件待核。",
+    "summary": "沿低迁移率 a 轴，双栅改变面外电位移场可翻转磁阻符号。沿高迁移率 b 轴，电位移场的影响弱。自旋过滤与磁振子散射的贡献来自模型和多项对照。",
+    "reportSlug": "2026-12-17",
+    "reportKind": "daily",
+    "reportUrl": "https://wang812229.github.io/crystal-growth-property-control/reports/2026-12-17/#paper-1",
+    "researchIdeas": [
+      {
+        "id": "crsbrcl-gate-sign-boundary",
+        "title": "少量 Cl 替代 Br 后，用双栅磁阻相图分开交换和散射变化",
+        "material": "CrSBr₁₋ₓClₓ，假定 Cl⁻ 在 Br⁻ 位，Cr³⁺/S²⁻ 名义计数不变。实际 x 以衍射与定量成分为准。可从 x≈0、0.1 及相邻低含量试样起步。",
+        "status": "needs-review",
+        "prediction": "先检验低量 Cl 使易轴对齐所需场降低这一有条件趋势。若独立磁化证实层间对齐场下移，则层间分量主导的负磁阻起始也应在相同厚度、固定 n 与 D 时移向更低场。把硬轴比较移到相同磁化分数后，若 a 轴零磁阻 D 仍随 x 漂移且跟随磁振子谱变化，则支持额外的层内贡献。D 漂移符号保持开放。",
+        "url": "https://wang812229.github.io/crystal-growth-property-control/ideas/#2026-12-17-crsbrcl-gate-sign-boundary"
+      }
+    ]
+  },
+  {
+    "id": "doi:10.1021/acsaelm.6c01922",
+    "title": "Unified Mechanism of Imprint, Wake-Up, and Pinched Hysteresis Loops in Sub-5 nm Ferroelectric Hf₀.₅Zr₀.₅O₂ Capacitors: Role of Local Imprint and Its Recovery",
+    "titleZh": "亚 5 nm 铁电 Hf₀.₅Zr₀.₅O₂ 电容的印记、唤醒与夹缩迟滞回线的统一机制：局部印记及其恢复的作用",
+    "authors": "Zhenhong Liu; Mitsuru Takenaka; Shinichi Takagi; Kasidit Toprasertpong",
+    "journal": "ACS Applied Electronic Materials",
+    "year": 2026,
+    "doi": "10.1021/acsaelm.6c01922",
+    "url": "https://doi.org/10.1021/acsaelm.6c01922",
+    "material": "Hf₀.₅Zr₀.₅O₂",
+    "tags": [
+      "正式期刊",
+      "Hf₀.₅Zr₀.₅O₂",
+      "晶体生长和物性调控"
+    ],
+    "category": "晶体生长和物性调控",
+    "date": "2026-12-17",
+    "access": "仅摘要。Crossref 的出版社摘要与元数据可读，ACS 正文、PDF 和 SI 入口返回访问拒绝。未取得合法公开作者稿。",
+    "summary": "作者报告净极化约为零的样品可经印记从唤醒态重新变为夹缩回线，J–E 峰分裂，支持局部反向印记解释。",
+    "reportSlug": "2026-12-17",
+    "reportKind": "daily",
+    "reportUrl": "https://wang812229.github.io/crystal-growth-property-control/reports/2026-12-17/#paper-2",
+    "researchIdeas": []
+  },
+  {
     "id": "doi:10.1038/s41467-026-80885-y",
     "title": "Alloy-engineered 2D untwisted moiré ferroelectrics",
     "titleZh": "合金工程构筑的二维非扭转莫尔铁电体",
@@ -11464,31 +11521,6 @@
     "reportSlug": "2026-10-30",
     "reportKind": "daily",
     "reportUrl": "https://wang812229.github.io/crystal-growth-property-control/reports/2026-10-30/#paper-8"
-  },
-  {
-    "id": "arxiv:2610.40423",
-    "title": "Electric field control of anisotropic spin traffic between spin-filtering and magnon-scattering in a layered antiferromagnet",
-    "authors": "Soliman, Mohamed; Aldea, Jaime Garrido; Borowski, Davy; Esteras, Dorye L.; Rajak, Neeraj K.; Chapuis, Niels; Ouerghi, Abdelkarim; Gloppe, Arnaud; Robert, Jérôme; Doudin, Bernard; Taniguchi, Takashi; Watanabe, Kenji; García, José H.; Roche, Stephan; Dayen, Jean-François",
-    "journal": "arXiv:2610.40423v1 · 实验与模型",
-    "year": 2026,
-    "doi": "2610.40423",
-    "url": "https://arxiv.org/abs/2610.40423",
-    "material": "CrSBr：把位移场、掺杂与接触几何分开",
-    "tags": [
-      "预印本",
-      "实验",
-      "全文精读",
-      "CrSBr",
-      "双栅",
-      "自旋过滤"
-    ],
-    "category": "二维材料与量子器件",
-    "date": "2026-10-30",
-    "access": "全文精读：24页PDF中主文Introduction/Results/Discussion及Methods（第2–19页）、图1–6已读，实际查看图4/6。独立SI未取得；合法arXiv源码包仅含主文、图及SI标签文件，未含正文引用的完整SI，S1–S48与表S4–S6的细节不伪称已读。",
-    "summary": "同一块反铁磁半导体可以测出正或负磁阻，关键不只是“掺了多少电子”，还包括电场把电子放在哪几层、接触从哪里注入。论文提供可检验的分流图景，尚未直接拍出逐层自旋电流。",
-    "reportSlug": "2026-10-30",
-    "reportKind": "daily",
-    "reportUrl": "https://wang812229.github.io/crystal-growth-property-control/reports/2026-10-30/#paper-9"
   },
   {
     "id": "doi:10.1103/6l9n-djww",
