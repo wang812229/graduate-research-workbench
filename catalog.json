@@ -1,5 +1,62 @@
 [
   {
+    "id": "doi:10.1021/acsami.6c21385",
+    "title": "Morphology-Programmable One-Step Synthesis of 1T′-MoS2 for High-Performance Electrochemical Gating in Organic Transistors",
+    "titleZh": "用于有机晶体管高性能电化学栅控的 1T′-MoS₂ 形貌可编程一步合成",
+    "authors": "Lifu Zhang; Matteo Massetti; Siyuan Deng; Yeonkyung Lee; Khaled Parvez; Han-Yan Wu; Chi-Yuan Yang; Evan Fisher; Deyu Tu; Simone Fabiano; Cecilia Mattevi",
+    "journal": "ACS Applied Materials &amp; Interfaces",
+    "year": 2026,
+    "doi": "10.1021/acsami.6c21385",
+    "url": "https://doi.org/10.1021/acsami.6c21385",
+    "material": "1T′-MoS₂",
+    "tags": [
+      "正式期刊",
+      "1T′-MoS₂",
+      "晶体生长和物性调控"
+    ],
+    "category": "晶体生长和物性调控",
+    "date": "2026-12-22",
+    "access": "仅摘要 · 出版社开放元数据与摘要。文章网页、全文、PDF、补件及新平台页面均返回 403；开放仓储与作者组合检索未找到可读稿。",
+    "summary": "论文的材料贡献是同一工艺中调节晶相与形貌，并用有机电化学晶体管作应用对照。现有可核资料限于摘要。",
+    "reportSlug": "2026-12-22",
+    "reportKind": "daily",
+    "reportUrl": "https://wang812229.github.io/crystal-growth-property-control/reports/2026-12-22/#paper-1",
+    "researchIdeas": [
+      {
+        "id": "mosse-rim-1t-prime-retention",
+        "title": "用硒富集边缘的 1T′-MoS₂₋ₓSeₓ 圆片检验回相起点",
+        "material": "整体低 Se 的 1T′-MoS₂₋ₓSeₓ 纳米片。中心硫富集，周缘具有可定量 Se 梯度，假定 Se²⁻ 占 S²⁻ 位。面内位置、层间偏置及空位待测。",
+        "status": "needs-review",
+        "prediction": "若边缘回相经局域滑移形核且该组成提高其动力学代价，富边组会先改变边缘转变时间和位置，再改变全片初期相分数。若相变位置与缺陷和氧分布关联更强，或均匀样有相同延迟，应纳入平均键环境和表面化学效应。",
+        "url": "https://wang812229.github.io/crystal-growth-property-control/ideas/#2026-12-22-mosse-rim-1t-prime-retention"
+      }
+    ]
+  },
+  {
+    "id": "doi:10.1021/jacs.6c17607",
+    "title": "Diboride-Derived Boron Templates for Borophene: Metal-Tunable Interfaces and Precursor Response to Metal Extraction",
+    "titleZh": "用于硼烯的二硼化物衍生硼模板：金属可调界面与前驱体对金属抽取的响应",
+    "authors": "Yu Li; Ozden Gunes Yildiz; Paul Simon; Yongfeng Guo; Xiao Ma; Ming Yao; Honglin Li; Umut Aydemir; Wan-Lu Li",
+    "journal": "Journal of the American\nChemical Society",
+    "year": 2026,
+    "doi": "10.1021/jacs.6c17607",
+    "url": "https://doi.org/10.1021/jacs.6c17607",
+    "material": "MgB₂／AlB₂／β-MoB₂ 衍生硼",
+    "tags": [
+      "正式期刊",
+      "MgB₂／AlB₂／β-MoB₂ 衍生硼",
+      "二维材料与量子器件"
+    ],
+    "category": "二维材料与量子器件",
+    "date": "2026-12-22",
+    "access": "仅摘要 · 出版社题录与公开摘要。JACS 网页、正文和 DOI 直连 PDF、补件均返回 403。未找到可访问作者稿。",
+    "summary": "MgB₂ 衍生产物失去可辨母相反射及 Mg 1s，整体以无序为主。β₁₂ 样局部纹理是候选解释。",
+    "reportSlug": "2026-12-22",
+    "reportKind": "daily",
+    "reportUrl": "https://wang812229.github.io/crystal-growth-property-control/reports/2026-12-22/#paper-2",
+    "researchIdeas": []
+  },
+  {
     "id": "arxiv:2612.30730",
     "title": "Chemical Control of Competing Electronic Orders through Dilute Chain Substitution in ZrTe₃",
     "titleZh": "通过稀量链位取代调控 ZrTe₃ 中相竞争的电子有序",
