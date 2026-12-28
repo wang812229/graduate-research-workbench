@@ -1,5 +1,38 @@
 [
   {
+    "id": "doi:10.1088/0256-307x/44/2/020720",
+    "title": "Fermi lune and non-reciprocal transport in rhombohedral multilayer graphene",
+    "titleZh": "菱方堆垛多层石墨烯中的新月形费米面与非互易输运",
+    "authors": "Min Li; Qingxin Li; Xin Lu; Hua Fan; Kenji Watanabe; Takashi Taniguchi; Yue Zhao; Xin-Cheng Xie; Lei Wang; Jianpeng Liu",
+    "journal": "Chinese Physics Letters",
+    "year": 2026,
+    "doi": "10.1088/0256-307x/44/2/020720",
+    "url": "https://doi.org/10.1088/0256-307x/44/2/020720",
+    "material": "双栅九层 ABC 堆垛石墨烯",
+    "tags": [
+      "期刊已接受",
+      "双栅九层 ABC 堆垛石墨烯",
+      "二维材料与量子器件"
+    ],
+    "category": "二维材料与量子器件",
+    "date": "2026-12-28",
+    "access": "全文精读 · IOP 公开 Accepted Manuscript §§I–III、图 1–5、表 1，以及 arXiv v2 补件 I–II、图 S1 和 S5–S7。",
+    "summary": "九层双栅器件在特定密度和位移场下的纵向电阻随电流方向变化，报告最大相对差异约 23%。非限制 Hartree–Fock 给出新月形费米面和两类轨道磁态，输运资料为间接检验。",
+    "reportSlug": "2026-12-28",
+    "reportKind": "daily",
+    "reportUrl": "https://wang812229.github.io/crystal-growth-property-control/reports/2026-12-28/#paper-1",
+    "researchIdeas": [
+      {
+        "id": "abc9-tunable-uniaxial-strain-domain-training",
+        "title": "双栅九层 ABC 石墨烯中用可逆单轴应变分辨轨道畴取向",
+        "material": "石墨/hBN/九层 ABC 堆垛 C/hBN/石墨，封装层跨接带面内单轴位移的绝缘夹具。优先同一器件可逆卸载，并制作近似相差 60° 的晶向夹持对照。",
+        "status": "needs-review",
+        "prediction": "若非互易响应由取向畴主导，固定栅点时，转动应变轴应改变多个纵向臂中奇电流分量的方位分布，反转小训练场有机会翻转剩磁分量。零应变重回初始权重。单轴机械扰动本身为时间反演偶，单靠它预计无法确定时间反演伙伴符号。若应变只改变零偏阻和偶分量，或奇成分不随训练而只随触点交换移动，优先解释为弹性散射、接触或热梯度。",
+        "url": "https://wang812229.github.io/crystal-growth-property-control/ideas/#2026-12-28-abc9-tunable-uniaxial-strain-domain-training"
+      }
+    ]
+  },
+  {
     "id": "doi:10.1021/jacs.6c23892",
     "title": "Crystal-Field-Dependent Magnetocaloric Effects in Triangular-Lattice Rare-Earth Borates: Insights into Sub-Kelvin Adiabatic Demagnetization Refrigeration",
     "titleZh": "三角晶格稀土硼酸盐中依赖晶体场的磁热效应及其对亚开尔文绝热退磁制冷的启示",
